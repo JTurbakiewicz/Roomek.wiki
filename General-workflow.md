@@ -1,1 +1,1 @@
-tbc
+![](https://i.postimg.cc/SshR7q5N/General-diagram.png)
