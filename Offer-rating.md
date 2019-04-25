@@ -23,3 +23,10 @@ All of the offers with the same city, district, offer_type and offer_purpose are
 ### District
 * If value is an empty string or is None -> rating is 0
 * Else -> rating is 1
+
+### Date of the offer
+* If `offer_age < 1 hour` -> `rating = 1`
+* If `offer_age < 4 hours` -> `rating = 0.75`
+* If `offer_age < 1 day` -> `rating = 0.5`
+* If `offer_age < 3 days` -> `rating = 0.25`
+* If `offer_age > 3 days` -> `rating = 0`
